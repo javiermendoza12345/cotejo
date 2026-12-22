@@ -4,11 +4,13 @@ Programa de escritorio gratuito para comparar, sincronizar y fusionar archivos y
 
 ## Ejecutar
 
-La carpeta `dist` no está en el repositorio: se genera al [compilar](#compilar).
+Requiere Java 17 o posterior. Descargue `Cotejo-1.0.0.jar` desde [Releases](https://github.com/javiermendoza12345/cotejo/releases) y ejecute:
 
-- Windows, sin instalar Java: `dist/Cotejo/Cotejo.exe`
-- Cualquier sistema con Java 17 o posterior: `java -jar dist/Cotejo.jar`
-- Línea de comandos: `dist/Cotejo/cotejo-cli.exe --help`
+```powershell
+java -jar Cotejo-1.0.0.jar
+```
+
+Para ver las opciones de línea de comandos agregue `--help`.
 
 ## Funciones
 
@@ -34,8 +36,10 @@ Requiere JDK 17 o posterior y Maven, con `JAVA_HOME` definido:
 powershell -ExecutionPolicy Bypass -File empaquetar.ps1
 ```
 
+El resultado queda en `dist`: el jar y una carpeta para Windows con `Cotejo.exe`, que no necesita Java instalado. Esa carpeta incluye parte del JDK usado para compilar; antes de redistribuirla, compruebe que la licencia de ese JDK lo permita. Con `-Release` se crean solo el jar con número de versión y su suma SHA-256.
+
 Las opciones y sesiones se guardan en la carpeta `.cotejo` del usuario.
 
 ## Licencia
 
-El código de Cotejo se distribuye con la licencia [MIT](LICENSE). Cada biblioteca incluida conserva su propia licencia; revíselas antes de redistribuir el programa compilado.
+El código de Cotejo se distribuye con la licencia [MIT](LICENSE). Las bibliotecas incluidas conservan la suya; están en [TERCEROS.txt](src/main/resources/META-INF/TERCEROS.txt).
