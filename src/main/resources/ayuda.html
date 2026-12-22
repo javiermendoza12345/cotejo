@@ -1,0 +1,30 @@
+<html><body style="margin:14px">
+<h1>Guía de uso de Cotejo</h1>
+<h2>Empezar</h2>
+<p>En Inicio elija un tipo de comparación, o arrastre dos archivos o carpetas. Cotejo elige la vista según el tipo de archivo. Las pestañas se guardan al salir y las comparaciones cerradas quedan en Recientes. Con <b>Sesión, Guardar sesión</b> conserva una comparación con sus reglas.</p>
+<h2>Texto</h2>
+<p>Los dos lados se editan directamente. <b>F8</b> y <b>F7</b> van a la diferencia siguiente y anterior. Las flechas del margen copian una sección completa. <b>Ctrl+R</b> copia la selección a la derecha y <b>Ctrl+L</b> a la izquierda. En <b>Reglas</b> decide qué diferencias son menores: espacios, mayúsculas, comentarios, expresiones regulares y reemplazos. Para alinear a mano, coloque el cursor en una línea de cada lado y use Alinear.</p>
+<p>Word, Excel, PDF y RTF se abren convertidos a texto, en modo de solo lectura.</p>
+<h2>Fusión</h2>
+<p>Indique izquierda, derecha y, si la tiene, la base u original. Los cambios sin choque se aplican solos; en los conflictos elija un lado, ambos o escriba el resultado. El panel inferior es la salida.</p>
+<h2>Carpetas</h2>
+<p>Los colores indican archivos diferentes, más antiguos o sin pareja. Copie, mueva, elimine o renombre desde el menú contextual. <b>Sincronizar</b> muestra cada acción antes de ejecutarla. En <b>Criterios, filtros y alineación</b> elige si se comparan fechas, tamaño o contenido, y qué archivos se omiten.</p>
+<p>Los archivos ZIP, TAR, GZ, BZ2, XZ y 7Z se abren como carpetas. RAR no está incluido. Una <b>instantánea</b> guarda el estado de una carpeta para compararla más adelante.</p>
+<h2>Rutas admitidas</h2>
+<ul>
+<li>Carpetas y archivos locales o de red</li>
+<li>Dentro de un comprimido: C:/datos/archivo.zip!/carpeta</li>
+<li>Servidores: sftp://usuario@servidor/ruta, ftp://, ftps://, https:// (WebDAV)</li>
+<li>Conexiones guardadas en Herramientas, Conexiones remotas: profile://nombre/ruta. Incluye S3, Dropbox y OneDrive</li>
+<li>Git: git://HEAD/C:/repositorio. Subversion: svn+https://servidor/ruta</li>
+</ul>
+<p>Git y Subversion necesitan sus programas de línea de comandos instalados.</p>
+<h2>Tablas</h2>
+<p>Compara CSV, TSV, tablas HTML y Excel. En <b>Columnas</b> elige la clave que empareja filas, las columnas que se ignoran y las tolerancias. Las celdas se editan y se guardan en CSV, TSV y Excel; las tablas HTML son de solo lectura.</p>
+<h2>Binario, imágenes y registro</h2>
+<p>La vista binaria alinea inserciones y permite editar bytes. La de imágenes compara con tolerancia, mezcla o superposición. La de registro lee claves del equipo, de otro equipo o de archivos .reg, y pide confirmación antes de escribir.</p>
+<h2>Automatización</h2>
+<p>Ejecute <b>cotejo --help</b> para ver las opciones de línea de comandos y los comandos de script. En Herramientas está la configuración para Git y para el menú contextual del Explorador.</p>
+<h2>Copias de seguridad</h2>
+<p>Antes de sobrescribir un archivo editado se guarda una copia con extensión .bak. La copia y sincronización de carpetas no crea copias. Puede cambiar la carpeta de copias en Opciones.</p>
+</body></html>
